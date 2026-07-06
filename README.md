@@ -13,5 +13,6 @@ An advanced, object-oriented desktop workstation engineered for real-time video 
 * **Intelligent Pedestrian Boundary Parsing (HOG):** Houses an integrated Histogram of Oriented Gradients (**HOG**) structural parser configured with a linear Support Vector Machine (**SVM**) default people detector for real-time human localization.
 * **Polymorphic Snapshot Capture:** Features a localized region-of-interest or full-frame matrix exporter that flushes processed bitmap arrays to an automated `./snapshots` directory using persistent Unix epoch timestamp schemas.
 
+<img width="800" height="435" alt="A3" src="https://github.com/user-attachments/assets/1fc04f39-5740-490f-a6af-d5a037d2331f" />
 ---
 Developed by Ugurcan Sonmezoglu and Ibrahim Ege Erdogdu
